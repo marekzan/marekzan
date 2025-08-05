@@ -16,7 +16,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-
+<!--
 <img
   src="https://github-readme-stats.vercel.app/api?username=marekzan&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false"
   alt="GitHub Stats"
@@ -26,11 +26,11 @@ Here are some ideas to get you started:
   src="https://github-readme-streak-stats.herokuapp.com/?user=marekzan&theme=tokyonight&hide_border=true"
   alt="GitHub Streak"
 /><br />
--->
+
 <img
   src="https://github-readme-stats.vercel.app/api/top-langs/?username=marekzan&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false&layout=compact"
   alt="Top Languages"
-/>
+/>-->
 <!-- Copy-paste in your Readme.md file -->
 
 <a href="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats?user_id=5881806" target="_blank" style="display: block" align="center">
